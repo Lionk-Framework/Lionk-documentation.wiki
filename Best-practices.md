@@ -47,8 +47,7 @@ Three files are required:
 - stylecop.json - used to define the rules for Stylecop.
 - Directory.Build.props - used to set some information for the build process and to include the Stylecop analyzers.
 
-These files can be found in this folder. Copy them to your project folder near the .sln file and that's all.
-
+These files can be found [here](https://github.com/Lionk-Framework/Lionk-documentation/tree/main/docs/best-practices). Copy them to your project folder near the .sln file and that's all.
 
 ### Code Documentation
 All code must be documented using XML comments. Write clear and concise XML comments in English for all public methods and classes.
