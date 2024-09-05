@@ -18,4 +18,4 @@
    - **Flexibility**: Be prepared to adapt development plans and product features in response to technological changes and user feedback.
 
 ### 5. **First plugin developement**
-    - **Plugin Development**: Create a simple plugin to demonstrate the process and provide a foundation for future plugin development.
+     **Plugin Development**: Create a simple plugin to demonstrate the process and provide a foundation for future plugin development.
