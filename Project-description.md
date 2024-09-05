@@ -1,4 +1,3 @@
-# .NET Plugin Architecture Project Description
 
 ## 1. Problem Statement
 ### 👀 Problem
