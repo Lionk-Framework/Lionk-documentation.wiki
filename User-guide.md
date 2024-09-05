@@ -9,30 +9,30 @@
 - [User Guide](#user-guide)
   - [Table of Contents](#table-of-contents)
   - [1. Introduction](#1-introduction)
-  - [2. Registration](#2-registration)
-  - [3. Main Features](#3-main-features)
-    - [3.1. Plugins](#31-plugins)
-      - [3.1.1 Plugins importation](#311-plugins-importation)
-      - [3.1.2 Plugins dependencies](#312-plugins-dependencies)
-    - [3.2. Components](#32-components)
-      - [3.2.1 View](#321-view)
-      - [3.2.2 Available components](#322-available-components)
-      - [3.2.3 Existing components](#323-existing-components)
-    - [3.3. Dashboard](#33-dashboard)
-      - [3.3.1. Widget selection](#331-widget-selection)
-      - [3.3.2. Widget base configuration](#332-widget-base-configuration)
-      - [3.3.3. Widget cyclic configuration](#333-widget-cyclic-configuration)
-      - [3.3.4. Manage widgets](#334-manage-widgets)
-    - [3.4. Cyclic](#34-cyclic)
-      - [3.4.1 View](#341-view)
-      - [3.4.2 Components](#342-components)
-    - [3.5. Notifications](#35-notifications)
-      - [3.5.1 Active tab](#351-active-tab)
-      - [3.5.2 History tab](#352-history-tab)
-      - [3.5.3 Configuration tab](#353-configuration-tab)
-  - [4. Manage your account](#4-manage-your-account)
-  - [5. Customization](#5-customization)
-  - [6. Quick comissioning guide](#6-quick-comissioning-guide)
+  - [2. Quick comissioning](#2-quick-comissioning-guide) 
+  - [3. Registration](#2-registration)
+  - [4. Main Features](#3-main-features)
+    - [4.1. Plugins](#31-plugins)
+      - [4.1.1 Plugins importation](#311-plugins-importation)
+      - [4.1.2 Plugins dependencies](#312-plugins-dependencies)
+    - [4.2. Components](#32-components)
+      - [4.2.1 View](#321-view)
+      - [4.2.2 Available components](#322-available-components)
+      - [4.2.3 Existing components](#323-existing-components)
+    - [4.3. Dashboard](#33-dashboard)
+      - [4.3.1. Widget selection](#331-widget-selection)
+      - [4.3.2. Widget base configuration](#332-widget-base-configuration)
+      - [4.3.3. Widget cyclic configuration](#333-widget-cyclic-configuration)
+      - [4.3.4. Manage widgets](#334-manage-widgets)
+    - [4.4. Cyclic](#34-cyclic)
+      - [4.4.1 View](#341-view)
+      - [4.4.2 Components](#342-components)
+    - [4.5. Notifications](#35-notifications)
+      - [4.5.1 Active tab](#351-active-tab)
+      - [4.5.2 History tab](#352-history-tab)
+      - [4.5.3 Configuration tab](#353-configuration-tab)
+  - [5. Manage your account](#4-manage-your-account)
+  - [6. Customization](#5-customization)
 
 <!-- /code_chunk_output -->
 
@@ -44,7 +44,19 @@ Welcome to Lionk! This guide will help you navigate the application's key featur
 
 ---
 
-## 2. Registration
+## 2. Quick comissioning guide
+
+To quickly get started with Lionk, follow these steps:
+
+1. **Register an account**: Create a new account to access the application.
+2. **Import Plugins**: Add external plugins to enhance the application's functionality. To test the plugin importation, you can use the provided `Lionk.TestComponent.dll` file and `Lionk.Core.dll` file and `Lionk.Core.Razor.dll` file. This will give you 2 components to work with and default views.
+[plugins available here](https://github.com/Lionk-Framework/Lionk/releases/tag/LionkApp_1.0.2)
+3. **Add Components**: Choose from the available components to add to your application.
+4. **Configure Widgets**: Customize your dashboard by selecting widgets and configuring their settings.
+
+---
+
+## 3. Registration
 
 ![registration](https://github.com/user-attachments/assets/268c1a68-090b-4a27-bc52-337e6a4de081)
 g)
@@ -57,13 +69,13 @@ Make sure to complete this step first to ensure you can fully explore and utiliz
 
 ---
 
-## 3. Main Features
+## 4. Main Features
 
-### 3.1. Plugins
+### 4.1. Plugins
 
 ![drawerTopPlugins](https://github.com/user-attachments/assets/483a7cd9-2017-44ee-b569-0fbd87772e8a)
 
-#### 3.1.1 Plugins importation
+#### 4.1.1 Plugins importation
 
 ![plugins](https://github.com/user-attachments/assets/28b8c977-6e3e-417c-aee8-3b7d5e04930e)
 
@@ -73,7 +85,7 @@ The Plugin import section allows you to add external plugins to enhance the func
 
 You can also simply drag and drop the plugin file into the designated area to import it.
 
-#### 3.1.2 Plugins dependencies
+#### 4.1.2 Plugins dependencies
 
 ![pluginsAfterImportation](https://github.com/user-attachments/assets/87960b57-0231-47e7-8cb0-66ae90e94f54)
 
@@ -87,23 +99,23 @@ If some dependencies are missing, the depedency will be highlighted in red, indi
 
 ---
 
-### 3.2. Components
+### 4.2. Components
 
 ![drawerTopComponents](https://github.com/user-attachments/assets/27196dc5-821d-46a6-9328-6d74cf739335)
 
-#### 3.2.1 View
+#### 4.2.1 View
 
 ![components](https://github.com/user-attachments/assets/4a1d43ac-4517-4d9f-a288-f566af049146)
 
 The Components section allows you to manage and organize components within your application. This interface provides an overview of available and existing components, enabling you to add or remove them as needed.
 
-#### 3.2.2 Available components
+#### 4.2.2 Available components
 
 ![componentsAvailability](https://github.com/user-attachments/assets/148a86a2-97db-419a-bba0-0ab90f2d7240)
 
 In the Available components section, you can see a list of all the components that can be added to your application. Each component is listed with its type and description. To add a component to your application, select it and click the **`ADD SELECTED`** button.
 
-#### 3.2.3 Existing components
+#### 4.2.3 Existing components
 
 ![componentsExistence](https://github.com/user-attachments/assets/bb18c068-71ee-4b74-8a9b-71f136e745d8)
 
@@ -111,13 +123,13 @@ The Existing components section displays the components that have already been a
 
 ---
 
-### 3.3. Dashboard
+### 4.3. Dashboard
 
 ![drawerTopDashboard](https://github.com/user-attachments/assets/1ae82270-ce57-4256-b1ef-ad95410f6e38)
 
 The Dashboard section allows you to manage and configure widgets that display various components and their data within your application. Here’s how you can set up and customize your widgets
 
-#### 3.3.1. Widget selection
+#### 4.3.1. Widget selection
 
 ![dashboardSelection](https://github.com/user-attachments/assets/0f912a48-1341-4af6-9550-0fe38ea5a2aa)
 
@@ -132,7 +144,7 @@ Then, click on `OK` to proceed.
 
 Now you can see the selected component within the selected widget in the dashboard.
 
-#### 3.3.2. Widget base configuration
+#### 4.3.2. Widget base configuration
 
 By clicking on the configuration button, you can configure the component's base settings. To have access to the default configuration view, you must import the plugin Lionk.Core and Lionk.Core.Razor.
 
@@ -148,7 +160,7 @@ This configuration is accessible by each component and allows you to set the nam
 
 This modification will affect the component name in the `component` tab.
 
-#### 3.3.3. Widget cyclic configuration
+#### 4.3.3. Widget cyclic configuration
 
 If the component that you want to configure is cyclic, a cyclic configuration will be available. by clicking on the left or right arrow.
 
@@ -159,7 +171,7 @@ You can update the period of the component and the "next execution" computation.
 
 When you pass your mouse over the selection of the "Next execution computation" selection radio buttons, you will see a tooltip that explains the different options.
 
-#### 3.3.4. Manage widgets
+#### 4.3.4. Manage widgets
 
 ![dashboardWidgetView](https://github.com/user-attachments/assets/faa94a78-a333-4c89-8719-73e32287a0a3)
 
@@ -167,11 +179,11 @@ Once the widget is configured and added to the dashboard, you can see it in acti
 
 ---
 
-### 3.4. Cyclic
+### 4.4. Cyclic
 
 ![drawerTopCyclic](https://github.com/user-attachments/assets/ffc32970-f97b-4b0d-a893-a37883fc4b2c)
 
-#### 3.4.1 View
+#### 4.4.1 View
 
 ![cyclic](https://github.com/user-attachments/assets/9a0592ab-3131-4a3e-9457-b0cdba9cb2ae)
 
@@ -186,7 +198,7 @@ You can pause the cyclic processes using the **`Pause`** button, and adjust the 
 
 <br>
 
-#### 3.4.2 Components
+#### 4.4.2 Components
 
 ![cyclicComponents](https://github.com/user-attachments/assets/b494a557-eaee-4de0-855f-a922d022ca4f)
 
@@ -199,7 +211,7 @@ Components in error state will prompt an **`action button`** (e.g., **`RESET`**)
 
 ---
 
-### 3.5. Notifications
+### 4.5. Notifications
 
 Actually this feature is not completely implemented, all the channels and notifiers are here for demonstration purposes. The notifications are not sent to the channels.
 
@@ -207,7 +219,7 @@ Actually this feature is not completely implemented, all the channels and notifi
 
 <br>
 
-#### 3.5.1 Active tab
+#### 4.5.1 Active tab
 
 ![active](https://github.com/user-attachments/assets/822dc4b7-6202-4cb9-b981-30dddb7c851e)
 
@@ -229,7 +241,7 @@ You can also access active notifications by clicking the **`bell button`** in th
 
 <br>
 
-#### 3.5.2 History tab
+#### 4.5.2 History tab
 
 ![history](https://github.com/user-attachments/assets/19d5bcda-8b1d-4fbb-a0af-5dda8eaf7b9e)
 
@@ -239,7 +251,7 @@ Together, these sections provide a comprehensive view of both ongoing and past n
 
 <br>
 
-#### 3.5.3 Configuration tab
+#### 4.5.3 Configuration tab
 
 ![configuration](https://github.com/user-attachments/assets/6c351fc4-a07e-49e6-b771-a70a2353acb9)
 
@@ -265,7 +277,7 @@ The Channels section lists the platforms through which notifications are sent, s
 
 ---
 
-## 4. Manage your account
+## 5. Manage your account
 
 ![drawerBottomProfile](https://github.com/user-attachments/assets/7aa71fe9-7891-48da-a824-f6d9e7f9d86b)
 
@@ -275,18 +287,8 @@ You can also manage the roles of different users in your application. The table 
 
 ---
 
-## 5. Customization
+## 6. Customization
 
 ![AppBarDarkMode](https://github.com/user-attachments/assets/d515645d-c15f-4eb0-8d8f-d8488e93f63e)
 
 **`Dark Mode`**: Customize the application's appearance by toggling **`Dark Mode`**. This option allows you to switch between the default light theme and a dark theme, which may be easier on the eyes, especially in low-light environments.
-
-## 6. Quick comissioning guide
-
-To quickly get started with Lionk, follow these steps:
-
-1. **Register an account**: Create a new account to access the application.
-2. **Import Plugins**: Add external plugins to enhance the application's functionality. To test the plugin importation, you can use the provided `Lionk.TestComponent.dll` file and `Lionk.Core.dll` file and `Lionk.Core.Razor.dll` file. This will give you 2 components to work with and default views.
-[plugins available here](https://github.com/Lionk-Framework/Lionk/releases/tag/LionkApp_1.0.2)
-3. **Add Components**: Choose from the available components to add to your application.
-4. **Configure Widgets**: Customize your dashboard by selecting widgets and configuring their settings.
