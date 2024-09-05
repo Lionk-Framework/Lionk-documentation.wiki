@@ -1,4 +1,4 @@
-## 0. Workflow Diagram
+## Workflow Diagram
 
 ![workflow](https://github.com/user-attachments/assets/39dd2d0d-5f6b-434c-800a-93025afc8545)
 
