@@ -271,3 +271,5 @@ This view provides a button to reset the `CounterValue` of the `Counter` compone
 ### Conclusion
 
 This guide provides a comprehensive overview of creating components and views for the Lionk Project. By following the steps outlined in this guide, adhering to the best practices, and understanding the requirements for development, you can develop robust and user-friendly plugins that extend the functionality of the Lionk Project framework. Happy coding!
+
+A complete exemple of heat regulation plugins can be found [here](https://github.com/Lionk-Framework/Lionk-Plugin-Regulation)
